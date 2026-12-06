@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <script>
+      if (window.location.hostname.endsWith("is-a.dev")) {
+        window.location.replace(
+          "https://www.kyokai.me" +
+          window.location.pathname +
+          window.location.search +
+          window.location.hash
+        );
+      }
+    </script>
+
     <meta name="description" content="Kyo's personal space - Web developer, anime enthusiast, and devoted DDLC fan. Just Monika.">
     <meta name="author" content="Kyoya">
     <meta name="keywords" content="Kyoya, kyoyacchi, Monika, DDLC, Doki Doki Literature Club, Just Monika, web developer, portfolio, anime, visual novel">
